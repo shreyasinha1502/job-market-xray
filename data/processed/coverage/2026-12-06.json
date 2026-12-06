@@ -1,0 +1,149 @@
+{
+  "snapshot_date": "2026-12-06",
+  "run_id": "20261206T121916Z",
+  "generated_at": "2026-12-06T12:20:37.865885+00:00",
+  "panel": {
+    "boards": 55,
+    "ok": 55,
+    "failed": []
+  },
+  "jobs": {
+    "returned_all_regions": 10176,
+    "in_region": 1287,
+    "out_of_region": 8889,
+    "skipped": 0,
+    "skip_reasons": {}
+  },
+  "stored_today": {
+    "new": 0,
+    "changed": 8,
+    "unchanged": 1279
+  },
+  "field_completeness_in_region": {
+    "description": 0.9992,
+    "company_name": 0.7001,
+    "cities": 0.9153,
+    "department": 0.9984,
+    "team": 0.2999,
+    "employment_type": 0.2875,
+    "workplace_type": 0.2976,
+    "published_at": 1.0,
+    "updated_at": 0.7001,
+    "url": 1.0
+  },
+  "description_chars": {
+    "min": 1167,
+    "median": 5669.5,
+    "p10": 3017,
+    "max": 12633
+  },
+  "roles": {
+    "counts": {
+      "software engineer": 231,
+      "machine learning engineer": 29,
+      "backend engineer": 30,
+      "data scientist": 20,
+      "data engineer": 10,
+      "data analyst": 29
+    },
+    "untagged": 971,
+    "multi_tagged": 33,
+    "tagged_share": 0.2455
+  },
+  "cities": {
+    "counts": {
+      "Bengaluru": 810,
+      "Delhi NCR": 229,
+      "Mumbai": 101,
+      "Hyderabad": 84,
+      "Pune": 33,
+      "Chandigarh": 25,
+      "Chennai": 22,
+      "Ahmedabad": 7,
+      "Jaipur": 3,
+      "Kochi": 2,
+      "Coimbatore": 1,
+      "Kolkata": 1
+    },
+    "country_level_only": 109
+  },
+  "config_sha256": {
+    "sources.yaml": "3b5004d7c975ad7ca3196cbc3be99e3bbc55beef3106ca7917822b9c72a8ce9c",
+    "regions.yaml": "822d44014e1ebb719d7d4e46256414bd192883758cb8d17a3780e2022b26f70c",
+    "panel.yaml": "077cfb3b0ca6607f940dba0e713f6c827fb1813a8d1f961beafa0b0e3a3180af"
+  },
+  "history": {
+    "snapshot_dates": [
+      "2026-10-01",
+      "2026-10-02",
+      "2026-10-03",
+      "2026-10-04",
+      "2026-10-05",
+      "2026-10-06",
+      "2026-10-07",
+      "2026-10-08",
+      "2026-10-09",
+      "2026-10-10",
+      "2026-10-11",
+      "2026-10-12",
+      "2026-10-13",
+      "2026-10-14",
+      "2026-10-15",
+      "2026-10-16",
+      "2026-10-17",
+      "2026-10-18",
+      "2026-10-19",
+      "2026-10-20",
+      "2026-10-21",
+      "2026-10-22",
+      "2026-10-23",
+      "2026-10-24",
+      "2026-10-26",
+      "2026-10-27",
+      "2026-10-28",
+      "2026-10-29",
+      "2026-10-30",
+      "2026-10-31",
+      "2026-11-01",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "n_days": 64
+  },
+  "skipped_records": [],
+  "notes": [
+    "Sampling frame is the fixed employer panel in config/panel.yaml, not the whole market.",
+    "first_seen_date on the first snapshot marks the panel start, not when a job was posted; use published_at for posting dates."
+  ]
+}
