@@ -449,6 +449,12 @@
       "n_postings": 20,
       "n_mentions": 98,
       "extracted_at": "2026-12-16T14:43:22.427226+00:00"
+    },
+    "2026-12-17": {
+      "postings_sha256": "40b3eb8d865ea762cd18015127cdadfb8a3c815dafe1c2f5132464f774bc453a",
+      "n_postings": 22,
+      "n_mentions": 101,
+      "extracted_at": "2026-12-17T10:16:36.673287+00:00"
     }
   }
 }
