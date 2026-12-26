@@ -1,0 +1,101 @@
+candidate,labels,postings,boards,example
+ai,GPE|ORG,661,46,AI
+ci,ORG|GPE,169,34,CI
+us,GPE,114,24,US
+api,ORG,107,29,API
+ai/ml,ORG,107,18,AI/ML
+ml,ORG|GPE,68,17,ML
+google,ORG,66,11,Google
+dns,ORG,63,10,DNS
+crm,PRODUCT,59,17,CRM
+finance,ORG|GPE|PRODUCT,53,21,Finance
+linux,PRODUCT|GPE|ORG,53,14,Linux
+mcp,ORG,52,22,MCP
+qa,ORG|GPE,52,13,QA
+whatsapp,ORG,50,5,Whatsapp
+erp,ORG,49,20,ERP
+sms,ORG,48,3,SMS
+san francisco,GPE,47,6,San Francisco
+computer science,ORG,44,12,Computer Science
+gtm,ORG,43,21,GTM
+u.s,GPE,43,6,U.S
+ui,ORG,41,15,UI
+security,ORG|GPE,40,3,Security
+linkedin,ORG|GPE,37,7,LinkedIn
+salesforce,ORG|PRODUCT|GPE,36,16,Salesforce
+iam,ORG,36,14,IAM
+engineering,ORG|GPE,34,17,Engineering
+"computer science, engineering",ORG,33,14,"Computer Science, Engineering"
+bachelor,ORG,32,12,Bachelor
+ip,ORG,32,6,IP
+customer success,ORG,31,15,Customer Success
+rbi,ORG,31,10,RBI
+sox,ORG,30,12,SOX
+mis,ORG,28,6,MIS
+operations,ORG,27,13,Operations
+success,ORG,27,9,Success
+fintech,ORG|GPE,27,7,Fintech
+langgraph,ORG|PRODUCT,26,10,LangGraph
+software engineer,ORG,26,8,Software Engineer
+bi,GPE|ORG,25,15,BI
+professional services,ORG,23,7,Professional Services
+"computer science, information systems",ORG,23,5,"Computer Science, Information Systems"
+account executive,ORG,22,12,Account Executive
+product management,ORG,22,10,Product Management
+apac,ORG,21,12,APAC
+fp&a,ORG,21,10,FP&A
+mlops,ORG,21,7,MLOps
+software development engineer,ORG,21,4,Software Development Engineer
+emea,ORG,20,12,EMEA
+cursor,GPE,19,11,Cursor
+software engineering,ORG,19,7,Software Engineering
+p&l,ORG,19,6,P&L
+big data,ORG,19,5,Big Data
+tcp/ip,ORG,19,5,TCP/IP
+treasury,ORG,18,10,Treasury
+sap,ORG|GPE,18,9,SAP
+github,PRODUCT|ORG,17,12,GitHub
+ca,ORG|PRODUCT,17,9,CA
+servicenow,ORG,17,9,ServiceNow
+soc,ORG,17,9,SOC
+graphql,GPE|ORG,17,8,GraphQL
+model context protocol,PRODUCT|ORG,17,8,Model Context Protocol
+data engineering,ORG,17,7,Data Engineering
+nbfc,ORG|GPE,17,4,NBFC
+bigquery,ORG,16,11,BigQuery
+sso,ORG,16,9,SSO
+ssl,ORG,16,6,SSL
+kyc,ORG,16,5,KYC
+oracle,ORG|GPE,15,11,Oracle
+android,ORG,15,10,Android
+legal,ORG|GPE,15,9,Legal
+gpu,ORG,15,7,GPU
+talent acquisition,ORG,15,6,Talent Acquisition
+apj,ORG,14,8,APJ
+s3,ORG,14,8,S3
+lms,ORG,14,7,LMS
+uk,GPE,14,7,UK
+karnataka,GPE,14,5,Karnataka
+clickhouse,ORG,13,10,ClickHouse
+sme,ORG,13,10,SME
+customer,ORG,13,9,Customer
+singapore,GPE,13,8,Singapore
+powerpoint,ORG,13,6,PowerPoint
+tls,ORG,13,6,TLS
+identity and access management,ORG,13,4,Identity and Access Management
+aiops,ORG,13,3,AIOps
+rca,ORG,12,9,RCA
+opentelemetry,ORG,12,8,OpenTelemetry
+sdk,ORG,12,8,SDK
+software,ORG,12,8,Software
+owasp,ORG,12,7,OWASP
+develop,ORG,12,6,Develop
+eks,ORG,12,6,EKS
+machine learning,ORG|PRODUCT,12,6,Machine Learning
+microsoft,ORG,12,6,Microsoft
+data,ORG,12,5,Data
+langsmith,ORG,12,4,LangSmith
+bgp,ORG,12,3,BGP
+electrical engineering,ORG,12,3,Electrical Engineering
+gdpr,ORG,11,9,GDPR
+information security,ORG,11,8,Information Security

@@ -503,6 +503,12 @@
       "n_postings": 5,
       "n_mentions": 7,
       "extracted_at": "2026-12-25T10:56:04.895512+00:00"
+    },
+    "2026-12-26": {
+      "postings_sha256": "5b685a2724e5b98693ffc3dfa1270db1a599dfb22760dfcb24226a7fb2ed5fd7",
+      "n_postings": 0,
+      "n_mentions": 0,
+      "extracted_at": "2026-12-26T10:28:01.576313+00:00"
     }
   }
 }
