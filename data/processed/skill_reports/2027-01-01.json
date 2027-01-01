@@ -1,0 +1,1283 @@
+{
+  "snapshot_date": "2027-01-01",
+  "generated_at": "2027-01-01T11:37:45.434513+00:00",
+  "extractor": {
+    "version": "m2.4",
+    "vocab_sha256": "1a7b1f373444d2f2b24fb4208ac89f163456192a4501c44296905974b40563bc",
+    "spacy": "3.8.16",
+    "model": "en_core_web_sm-3.8.0"
+  },
+  "vocab": {
+    "skills": 104,
+    "surface_forms": 189,
+    "never_seen_in_snapshot": [
+      "spacy",
+      "transformers"
+    ]
+  },
+  "coverage": {
+    "definition": "posting has >=1 valid vocabulary skill in title, intro, responsibilities or requirements (company about/benefits/legal sections excluded)",
+    "all_in_region": {
+      "postings": 1143,
+      "with_skill": 812,
+      "coverage": 0.7104
+    },
+    "by_role": {
+      "data scientist": {
+        "postings": 21,
+        "with_skill": 21,
+        "coverage": 1.0
+      },
+      "machine learning engineer": {
+        "postings": 25,
+        "with_skill": 25,
+        "coverage": 1.0
+      },
+      "data analyst": {
+        "postings": 24,
+        "with_skill": 20,
+        "coverage": 0.8333
+      },
+      "data engineer": {
+        "postings": 10,
+        "with_skill": 9,
+        "coverage": 0.9
+      },
+      "backend engineer": {
+        "postings": 17,
+        "with_skill": 14,
+        "coverage": 0.8235
+      },
+      "software engineer": {
+        "postings": 181,
+        "with_skill": 176,
+        "coverage": 0.9724
+      },
+      "(no tracked role)": {
+        "postings": 885,
+        "with_skill": 564,
+        "coverage": 0.6373
+      }
+    },
+    "requirements_only": {
+      "postings": 1143,
+      "with_skill": 726,
+      "coverage": 0.6352
+    },
+    "anywhere_incl_boilerplate": {
+      "postings": 1143,
+      "with_skill": 855,
+      "coverage": 0.748
+    }
+  },
+  "skills": [
+    {
+      "skill": "python",
+      "category": "languages",
+      "postings": 333,
+      "share": 0.2913,
+      "in_requirements_or_title": 309,
+      "boards": 39,
+      "top_board": "purestorage",
+      "top_board_share": 0.105
+    },
+    {
+      "skill": "aws",
+      "category": "cloud_ops",
+      "postings": 267,
+      "share": 0.2336,
+      "in_requirements_or_title": 239,
+      "boards": 37,
+      "top_board": "okta",
+      "top_board_share": 0.195
+    },
+    {
+      "skill": "sql",
+      "category": "languages",
+      "postings": 225,
+      "share": 0.1969,
+      "in_requirements_or_title": 198,
+      "boards": 39,
+      "top_board": "paytm",
+      "top_board_share": 0.093
+    },
+    {
+      "skill": "azure",
+      "category": "cloud_ops",
+      "postings": 193,
+      "share": 0.1689,
+      "in_requirements_or_title": 174,
+      "boards": 33,
+      "top_board": "databricks",
+      "top_board_share": 0.119
+    },
+    {
+      "skill": "gcp",
+      "category": "cloud_ops",
+      "postings": 193,
+      "share": 0.1689,
+      "in_requirements_or_title": 175,
+      "boards": 32,
+      "top_board": "okta",
+      "top_board_share": 0.13
+    },
+    {
+      "skill": "java",
+      "category": "languages",
+      "postings": 171,
+      "share": 0.1496,
+      "in_requirements_or_title": 156,
+      "boards": 29,
+      "top_board": "okta",
+      "top_board_share": 0.187
+    },
+    {
+      "skill": "kubernetes",
+      "category": "cloud_ops",
+      "postings": 171,
+      "share": 0.1496,
+      "in_requirements_or_title": 157,
+      "boards": 31,
+      "top_board": "okta",
+      "top_board_share": 0.152
+    },
+    {
+      "skill": "go",
+      "category": "languages",
+      "postings": 159,
+      "share": 0.1391,
+      "in_requirements_or_title": 145,
+      "boards": 28,
+      "top_board": "zscaler",
+      "top_board_share": 0.151
+    },
+    {
+      "skill": "llm",
+      "category": "ml_dl_nlp",
+      "postings": 155,
+      "share": 0.1356,
+      "in_requirements_or_title": 140,
+      "boards": 38,
+      "top_board": "sarvam",
+      "top_board_share": 0.135
+    },
+    {
+      "skill": "generative ai",
+      "category": "ml_dl_nlp",
+      "postings": 124,
+      "share": 0.1085,
+      "in_requirements_or_title": 60,
+      "boards": 23,
+      "top_board": "inmobi",
+      "top_board_share": 0.25
+    },
+    {
+      "skill": "ai agents",
+      "category": "ml_dl_nlp",
+      "postings": 110,
+      "share": 0.0962,
+      "in_requirements_or_title": 61,
+      "boards": 31,
+      "top_board": "okta",
+      "top_board_share": 0.1
+    },
+    {
+      "skill": "devops",
+      "category": "cloud_ops",
+      "postings": 103,
+      "share": 0.0901,
+      "in_requirements_or_title": 72,
+      "boards": 27,
+      "top_board": "mongodb",
+      "top_board_share": 0.146
+    },
+    {
+      "skill": "rest",
+      "category": "web_backend",
+      "postings": 97,
+      "share": 0.0849,
+      "in_requirements_or_title": 81,
+      "boards": 27,
+      "top_board": "okta",
+      "top_board_share": 0.268
+    },
+    {
+      "skill": "terraform",
+      "category": "cloud_ops",
+      "postings": 92,
+      "share": 0.0805,
+      "in_requirements_or_title": 76,
+      "boards": 23,
+      "top_board": "okta",
+      "top_board_share": 0.261
+    },
+    {
+      "skill": "excel",
+      "category": "viz_bi",
+      "postings": 90,
+      "share": 0.0787,
+      "in_requirements_or_title": 80,
+      "boards": 22,
+      "top_board": "paytm",
+      "top_board_share": 0.433
+    },
+    {
+      "skill": "docker",
+      "category": "cloud_ops",
+      "postings": 85,
+      "share": 0.0744,
+      "in_requirements_or_title": 83,
+      "boards": 21,
+      "top_board": "okta",
+      "top_board_share": 0.165
+    },
+    {
+      "skill": "iac",
+      "category": "cloud_ops",
+      "postings": 82,
+      "share": 0.0717,
+      "in_requirements_or_title": 68,
+      "boards": 23,
+      "top_board": "okta",
+      "top_board_share": 0.244
+    },
+    {
+      "skill": "postgresql",
+      "category": "data_eng",
+      "postings": 81,
+      "share": 0.0709,
+      "in_requirements_or_title": 65,
+      "boards": 20,
+      "top_board": "okta",
+      "top_board_share": 0.21
+    },
+    {
+      "skill": "c++",
+      "category": "languages",
+      "postings": 78,
+      "share": 0.0682,
+      "in_requirements_or_title": 71,
+      "boards": 15,
+      "top_board": "purestorage",
+      "top_board_share": 0.308
+    },
+    {
+      "skill": "javascript",
+      "category": "languages",
+      "postings": 75,
+      "share": 0.0656,
+      "in_requirements_or_title": 62,
+      "boards": 21,
+      "top_board": "okta",
+      "top_board_share": 0.227
+    },
+    {
+      "skill": "spark",
+      "category": "data_eng",
+      "postings": 71,
+      "share": 0.0621,
+      "in_requirements_or_title": 56,
+      "boards": 15,
+      "top_board": "databricks",
+      "top_board_share": 0.254
+    },
+    {
+      "skill": "kafka",
+      "category": "data_eng",
+      "postings": 63,
+      "share": 0.0551,
+      "in_requirements_or_title": 53,
+      "boards": 19,
+      "top_board": "mongodb",
+      "top_board_share": 0.159
+    },
+    {
+      "skill": "react",
+      "category": "web_backend",
+      "postings": 60,
+      "share": 0.0525,
+      "in_requirements_or_title": 51,
+      "boards": 21,
+      "top_board": "okta",
+      "top_board_share": 0.317
+    },
+    {
+      "skill": "sre",
+      "category": "cloud_ops",
+      "postings": 54,
+      "share": 0.0472,
+      "in_requirements_or_title": 29,
+      "boards": 20,
+      "top_board": "okta",
+      "top_board_share": 0.278
+    },
+    {
+      "skill": "oauth",
+      "category": "security_net",
+      "postings": 49,
+      "share": 0.0429,
+      "in_requirements_or_title": 47,
+      "boards": 12,
+      "top_board": "okta",
+      "top_board_share": 0.531
+    },
+    {
+      "skill": "mysql",
+      "category": "data_eng",
+      "postings": 47,
+      "share": 0.0411,
+      "in_requirements_or_title": 45,
+      "boards": 18,
+      "top_board": "okta",
+      "top_board_share": 0.362
+    },
+    {
+      "skill": "typescript",
+      "category": "languages",
+      "postings": 43,
+      "share": 0.0376,
+      "in_requirements_or_title": 33,
+      "boards": 17,
+      "top_board": "okta",
+      "top_board_share": 0.256
+    },
+    {
+      "skill": "git",
+      "category": "cloud_ops",
+      "postings": 42,
+      "share": 0.0367,
+      "in_requirements_or_title": 39,
+      "boards": 21,
+      "top_board": "rubrik",
+      "top_board_share": 0.167
+    },
+    {
+      "skill": "netsuite",
+      "category": "enterprise_apps",
+      "postings": 42,
+      "share": 0.0367,
+      "in_requirements_or_title": 32,
+      "boards": 15,
+      "top_board": "okta",
+      "top_board_share": 0.238
+    },
+    {
+      "skill": "jira",
+      "category": "viz_bi",
+      "postings": 41,
+      "share": 0.0359,
+      "in_requirements_or_title": 35,
+      "boards": 22,
+      "top_board": "purestorage",
+      "top_board_share": 0.146
+    },
+    {
+      "skill": "node.js",
+      "category": "web_backend",
+      "postings": 37,
+      "share": 0.0324,
+      "in_requirements_or_title": 28,
+      "boards": 9,
+      "top_board": "mongodb",
+      "top_board_share": 0.405
+    },
+    {
+      "skill": "snowflake",
+      "category": "data_eng",
+      "postings": 35,
+      "share": 0.0306,
+      "in_requirements_or_title": 31,
+      "boards": 14,
+      "top_board": "sigmoid",
+      "top_board_share": 0.2
+    },
+    {
+      "skill": "nosql",
+      "category": "data_eng",
+      "postings": 34,
+      "share": 0.0297,
+      "in_requirements_or_title": 27,
+      "boards": 16,
+      "top_board": "mongodb",
+      "top_board_share": 0.206
+    },
+    {
+      "skill": "rust",
+      "category": "languages",
+      "postings": 32,
+      "share": 0.028,
+      "in_requirements_or_title": 29,
+      "boards": 12,
+      "top_board": "zscaler",
+      "top_board_share": 0.281
+    },
+    {
+      "skill": "scala",
+      "category": "languages",
+      "postings": 32,
+      "share": 0.028,
+      "in_requirements_or_title": 31,
+      "boards": 11,
+      "top_board": "databricks",
+      "top_board_share": 0.469
+    },
+    {
+      "skill": "tableau",
+      "category": "viz_bi",
+      "postings": 32,
+      "share": 0.028,
+      "in_requirements_or_title": 30,
+      "boards": 16,
+      "top_board": "sigmoid",
+      "top_board_share": 0.188
+    },
+    {
+      "skill": "bash",
+      "category": "languages",
+      "postings": 30,
+      "share": 0.0262,
+      "in_requirements_or_title": 27,
+      "boards": 14,
+      "top_board": "zscaler",
+      "top_board_share": 0.167
+    },
+    {
+      "skill": "r",
+      "category": "languages",
+      "postings": 29,
+      "share": 0.0254,
+      "in_requirements_or_title": 26,
+      "boards": 10,
+      "top_board": "sigmoid",
+      "top_board_share": 0.241
+    },
+    {
+      "skill": "ruby",
+      "category": "languages",
+      "postings": 29,
+      "share": 0.0254,
+      "in_requirements_or_title": 24,
+      "boards": 8,
+      "top_board": "mongodb",
+      "top_board_share": 0.31
+    },
+    {
+      "skill": "copilot",
+      "category": "ml_dl_nlp",
+      "postings": 28,
+      "share": 0.0245,
+      "in_requirements_or_title": 13,
+      "boards": 12,
+      "top_board": "mongodb",
+      "top_board_share": 0.179
+    },
+    {
+      "skill": "scrum",
+      "category": "practices",
+      "postings": 28,
+      "share": 0.0245,
+      "in_requirements_or_title": 22,
+      "boards": 13,
+      "top_board": "okta",
+      "top_board_share": 0.321
+    },
+    {
+      "skill": "google sheets",
+      "category": "viz_bi",
+      "postings": 27,
+      "share": 0.0236,
+      "in_requirements_or_title": 25,
+      "boards": 11,
+      "top_board": "paytm",
+      "top_board_share": 0.556
+    },
+    {
+      "skill": "c#",
+      "category": "languages",
+      "postings": 26,
+      "share": 0.0227,
+      "in_requirements_or_title": 22,
+      "boards": 4,
+      "top_board": "mongodb",
+      "top_board_share": 0.731
+    },
+    {
+      "skill": "power bi",
+      "category": "viz_bi",
+      "postings": 26,
+      "share": 0.0227,
+      "in_requirements_or_title": 25,
+      "boards": 12,
+      "top_board": "sigmoid",
+      "top_board_share": 0.308
+    },
+    {
+      "skill": "spring boot",
+      "category": "web_backend",
+      "postings": 26,
+      "share": 0.0227,
+      "in_requirements_or_title": 24,
+      "boards": 9,
+      "top_board": "okta",
+      "top_board_share": 0.577
+    },
+    {
+      "skill": "hadoop",
+      "category": "data_eng",
+      "postings": 25,
+      "share": 0.0219,
+      "in_requirements_or_title": 25,
+      "boards": 6,
+      "top_board": "databricks",
+      "top_board_share": 0.52
+    },
+    {
+      "skill": "claude code",
+      "category": "ml_dl_nlp",
+      "postings": 24,
+      "share": 0.021,
+      "in_requirements_or_title": 20,
+      "boards": 12,
+      "top_board": "mongodb",
+      "top_board_share": 0.292
+    },
+    {
+      "skill": "iso 27001",
+      "category": "security_net",
+      "postings": 24,
+      "share": 0.021,
+      "in_requirements_or_title": 17,
+      "boards": 14,
+      "top_board": "sarvam",
+      "top_board_share": 0.167
+    },
+    {
+      "skill": "databricks",
+      "category": "data_eng",
+      "postings": 23,
+      "share": 0.0201,
+      "in_requirements_or_title": 21,
+      "boards": 9,
+      "top_board": "sigmoid",
+      "top_board_share": 0.391
+    },
+    {
+      "skill": "gsuite",
+      "category": "viz_bi",
+      "postings": 23,
+      "share": 0.0201,
+      "in_requirements_or_title": 19,
+      "boards": 15,
+      "top_board": "okta",
+      "top_board_share": 0.174
+    },
+    {
+      "skill": "siem",
+      "category": "security_net",
+      "postings": 23,
+      "share": 0.0201,
+      "in_requirements_or_title": 21,
+      "boards": 10,
+      "top_board": "sumologic",
+      "top_board_share": 0.261
+    },
+    {
+      "skill": "soc 2",
+      "category": "security_net",
+      "postings": 23,
+      "share": 0.0201,
+      "in_requirements_or_title": 17,
+      "boards": 12,
+      "top_board": "okta",
+      "top_board_share": 0.174
+    },
+    {
+      "skill": "ms office",
+      "category": "viz_bi",
+      "postings": 22,
+      "share": 0.0192,
+      "in_requirements_or_title": 16,
+      "boards": 7,
+      "top_board": "paytm",
+      "top_board_share": 0.455
+    },
+    {
+      "skill": "unix",
+      "category": "cloud_ops",
+      "postings": 21,
+      "share": 0.0184,
+      "in_requirements_or_title": 21,
+      "boards": 7,
+      "top_board": "zscaler",
+      "top_board_share": 0.333
+    },
+    {
+      "skill": "api gateway",
+      "category": "web_backend",
+      "postings": 19,
+      "share": 0.0166,
+      "in_requirements_or_title": 12,
+      "boards": 6,
+      "top_board": "rubrik",
+      "top_board_share": 0.368
+    },
+    {
+      "skill": "mlflow",
+      "category": "cloud_ops",
+      "postings": 19,
+      "share": 0.0166,
+      "in_requirements_or_title": 7,
+      "boards": 5,
+      "top_board": "databricks",
+      "top_board_share": 0.632
+    },
+    {
+      "skill": "github actions",
+      "category": "cloud_ops",
+      "postings": 18,
+      "share": 0.0157,
+      "in_requirements_or_title": 11,
+      "boards": 11,
+      "top_board": "okta",
+      "top_board_share": 0.167
+    },
+    {
+      "skill": "load balancer",
+      "category": "security_net",
+      "postings": 18,
+      "share": 0.0157,
+      "in_requirements_or_title": 12,
+      "boards": 8,
+      "top_board": "zeta",
+      "top_board_share": 0.278
+    },
+    {
+      "skill": "argocd",
+      "category": "cloud_ops",
+      "postings": 17,
+      "share": 0.0149,
+      "in_requirements_or_title": 11,
+      "boards": 10,
+      "top_board": "okta",
+      "top_board_share": 0.176
+    },
+    {
+      "skill": "datadog",
+      "category": "cloud_ops",
+      "postings": 17,
+      "share": 0.0149,
+      "in_requirements_or_title": 11,
+      "boards": 11,
+      "top_board": "okta",
+      "top_board_share": 0.176
+    },
+    {
+      "skill": "dbt",
+      "category": "data_eng",
+      "postings": 17,
+      "share": 0.0149,
+      "in_requirements_or_title": 12,
+      "boards": 9,
+      "top_board": "fivetran",
+      "top_board_share": 0.353
+    },
+    {
+      "skill": "langchain",
+      "category": "ml_dl_nlp",
+      "postings": 17,
+      "share": 0.0149,
+      "in_requirements_or_title": 13,
+      "boards": 10,
+      "top_board": "databricks",
+      "top_board_share": 0.235
+    },
+    {
+      "skill": "vmware",
+      "category": "cloud_ops",
+      "postings": 17,
+      "share": 0.0149,
+      "in_requirements_or_title": 17,
+      "boards": 4,
+      "top_board": "purestorage",
+      "top_board_share": 0.706
+    },
+    {
+      "skill": "airflow",
+      "category": "data_eng",
+      "postings": 16,
+      "share": 0.014,
+      "in_requirements_or_title": 14,
+      "boards": 11,
+      "top_board": "sigmoid",
+      "top_board_share": 0.188
+    },
+    {
+      "skill": "cpq",
+      "category": "enterprise_apps",
+      "postings": 16,
+      "share": 0.014,
+      "in_requirements_or_title": 13,
+      "boards": 9,
+      "top_board": "zscaler",
+      "top_board_share": 0.188
+    },
+    {
+      "skill": "next.js",
+      "category": "web_backend",
+      "postings": 16,
+      "share": 0.014,
+      "in_requirements_or_title": 11,
+      "boards": 6,
+      "top_board": "rubrik",
+      "top_board_share": 0.438
+    },
+    {
+      "skill": "vpn",
+      "category": "security_net",
+      "postings": 16,
+      "share": 0.014,
+      "in_requirements_or_title": 14,
+      "boards": 6,
+      "top_board": "zscaler",
+      "top_board_share": 0.562
+    },
+    {
+      "skill": "elk stack",
+      "category": "cloud_ops",
+      "postings": 15,
+      "share": 0.0131,
+      "in_requirements_or_title": 12,
+      "boards": 8,
+      "top_board": "zeta",
+      "top_board_share": 0.333
+    },
+    {
+      "skill": "gitlab",
+      "category": "cloud_ops",
+      "postings": 15,
+      "share": 0.0131,
+      "in_requirements_or_title": 8,
+      "boards": 9,
+      "top_board": "zscaler",
+      "top_board_share": 0.2
+    },
+    {
+      "skill": "looker",
+      "category": "viz_bi",
+      "postings": 15,
+      "share": 0.0131,
+      "in_requirements_or_title": 15,
+      "boards": 11,
+      "top_board": "paytm",
+      "top_board_share": 0.333
+    },
+    {
+      "skill": "nlp",
+      "category": "ml_dl_nlp",
+      "postings": 15,
+      "share": 0.0131,
+      "in_requirements_or_title": 14,
+      "boards": 6,
+      "top_board": "rubrik",
+      "top_board_share": 0.467
+    },
+    {
+      "skill": "active directory",
+      "category": "security_net",
+      "postings": 14,
+      "share": 0.0122,
+      "in_requirements_or_title": 10,
+      "boards": 4,
+      "top_board": "rubrik",
+      "top_board_share": 0.429
+    },
+    {
+      "skill": "ipsec",
+      "category": "security_net",
+      "postings": 13,
+      "share": 0.0114,
+      "in_requirements_or_title": 13,
+      "boards": 2,
+      "top_board": "zscaler",
+      "top_board_share": 0.923
+    },
+    {
+      "skill": "macos",
+      "category": "cloud_ops",
+      "postings": 13,
+      "share": 0.0114,
+      "in_requirements_or_title": 12,
+      "boards": 8,
+      "top_board": "netskope",
+      "top_board_share": 0.308
+    },
+    {
+      "skill": "openshift",
+      "category": "cloud_ops",
+      "postings": 13,
+      "share": 0.0114,
+      "in_requirements_or_title": 12,
+      "boards": 4,
+      "top_board": "purestorage",
+      "top_board_share": 0.462
+    },
+    {
+      "skill": "apex",
+      "category": "enterprise_apps",
+      "postings": 12,
+      "share": 0.0105,
+      "in_requirements_or_title": 10,
+      "boards": 7,
+      "top_board": "mongodb",
+      "top_board_share": 0.5
+    },
+    {
+      "skill": "elasticsearch",
+      "category": "data_eng",
+      "postings": 11,
+      "share": 0.0096,
+      "in_requirements_or_title": 10,
+      "boards": 8,
+      "top_board": "okta",
+      "top_board_share": 0.273
+    },
+    {
+      "skill": "mulesoft",
+      "category": "enterprise_apps",
+      "postings": 11,
+      "share": 0.0096,
+      "in_requirements_or_title": 10,
+      "boards": 5,
+      "top_board": "rubrik",
+      "top_board_share": 0.636
+    },
+    {
+      "skill": "scikit-learn",
+      "category": "ml_dl_nlp",
+      "postings": 11,
+      "share": 0.0096,
+      "in_requirements_or_title": 9,
+      "boards": 4,
+      "top_board": "sigmoid",
+      "top_board_share": 0.727
+    },
+    {
+      "skill": "dynamodb",
+      "category": "data_eng",
+      "postings": 10,
+      "share": 0.0087,
+      "in_requirements_or_title": 8,
+      "boards": 6,
+      "top_board": "okta",
+      "top_board_share": 0.3
+    },
+    {
+      "skill": "hugging face",
+      "category": "ml_dl_nlp",
+      "postings": 10,
+      "share": 0.0087,
+      "in_requirements_or_title": 10,
+      "boards": 3,
+      "top_board": "rubrik",
+      "top_board_share": 0.7
+    },
+    {
+      "skill": "pytorch",
+      "category": "ml_dl_nlp",
+      "postings": 10,
+      "share": 0.0087,
+      "in_requirements_or_title": 8,
+      "boards": 6,
+      "top_board": "glance",
+      "top_board_share": 0.4
+    },
+    {
+      "skill": "tdd",
+      "category": "practices",
+      "postings": 10,
+      "share": 0.0087,
+      "in_requirements_or_title": 8,
+      "boards": 4,
+      "top_board": "okta",
+      "top_board_share": 0.6
+    },
+    {
+      "skill": "waf",
+      "category": "security_net",
+      "postings": 10,
+      "share": 0.0087,
+      "in_requirements_or_title": 7,
+      "boards": 7,
+      "top_board": "zeta",
+      "top_board_share": 0.3
+    },
+    {
+      "skill": "agentforce",
+      "category": "enterprise_apps",
+      "postings": 9,
+      "share": 0.0079,
+      "in_requirements_or_title": 5,
+      "boards": 3,
+      "top_board": "mongodb",
+      "top_board_share": 0.778
+    },
+    {
+      "skill": "gitops",
+      "category": "cloud_ops",
+      "postings": 9,
+      "share": 0.0079,
+      "in_requirements_or_title": 6,
+      "boards": 7,
+      "top_board": "zscaler",
+      "top_board_share": 0.222
+    },
+    {
+      "skill": "lightning web components",
+      "category": "enterprise_apps",
+      "postings": 9,
+      "share": 0.0079,
+      "in_requirements_or_title": 6,
+      "boards": 5,
+      "top_board": "mongodb",
+      "top_board_share": 0.556
+    },
+    {
+      "skill": "hubspot",
+      "category": "enterprise_apps",
+      "postings": 8,
+      "share": 0.007,
+      "in_requirements_or_title": 6,
+      "boards": 4,
+      "top_board": "spotdraft",
+      "top_board_share": 0.375
+    },
+    {
+      "skill": "tensorflow",
+      "category": "ml_dl_nlp",
+      "postings": 8,
+      "share": 0.007,
+      "in_requirements_or_title": 6,
+      "boards": 4,
+      "top_board": "glance",
+      "top_board_share": 0.5
+    },
+    {
+      "skill": "https",
+      "category": "security_net",
+      "postings": 7,
+      "share": 0.0061,
+      "in_requirements_or_title": 5,
+      "boards": 4,
+      "top_board": "zscaler",
+      "top_board_share": 0.571
+    },
+    {
+      "skill": "kotlin",
+      "category": "languages",
+      "postings": 6,
+      "share": 0.0052,
+      "in_requirements_or_title": 5,
+      "boards": 4,
+      "top_board": "toast",
+      "top_board_share": 0.5
+    },
+    {
+      "skill": "perl",
+      "category": "languages",
+      "postings": 6,
+      "share": 0.0052,
+      "in_requirements_or_title": 4,
+      "boards": 2,
+      "top_board": "mongodb",
+      "top_board_share": 0.833
+    },
+    {
+      "skill": "php",
+      "category": "languages",
+      "postings": 6,
+      "share": 0.0052,
+      "in_requirements_or_title": 4,
+      "boards": 2,
+      "top_board": "mongodb",
+      "top_board_share": 0.833
+    },
+    {
+      "skill": "crossplane",
+      "category": "cloud_ops",
+      "postings": 4,
+      "share": 0.0035,
+      "in_requirements_or_title": 2,
+      "boards": 4,
+      "top_board": "zscaler",
+      "top_board_share": 0.25
+    },
+    {
+      "skill": "opensearch",
+      "category": "data_eng",
+      "postings": 4,
+      "share": 0.0035,
+      "in_requirements_or_title": 4,
+      "boards": 2,
+      "top_board": "zeta",
+      "top_board_share": 0.75
+    },
+    {
+      "skill": ".net",
+      "category": "languages",
+      "postings": 3,
+      "share": 0.0026,
+      "in_requirements_or_title": 3,
+      "boards": 1,
+      "top_board": "okta",
+      "top_board_share": 1.0
+    },
+    {
+      "skill": "orm",
+      "category": "web_backend",
+      "postings": 3,
+      "share": 0.0026,
+      "in_requirements_or_title": 3,
+      "boards": 2,
+      "top_board": "mongodb",
+      "top_board_share": 0.667
+    },
+    {
+      "skill": "streamlit",
+      "category": "viz_bi",
+      "postings": 3,
+      "share": 0.0026,
+      "in_requirements_or_title": 3,
+      "boards": 2,
+      "top_board": "zscaler",
+      "top_board_share": 0.667
+    },
+    {
+      "skill": "swift",
+      "category": "languages",
+      "postings": 2,
+      "share": 0.0017,
+      "in_requirements_or_title": 2,
+      "boards": 2,
+      "top_board": "sarvam",
+      "top_board_share": 0.5
+    },
+    {
+      "skill": "wifi",
+      "category": "security_net",
+      "postings": 2,
+      "share": 0.0017,
+      "in_requirements_or_title": 1,
+      "boards": 2,
+      "top_board": "okta",
+      "top_board_share": 0.5
+    },
+    {
+      "skill": "computer vision",
+      "category": "ml_dl_nlp",
+      "postings": 1,
+      "share": 0.0009,
+      "in_requirements_or_title": 1,
+      "boards": 1,
+      "top_board": "samsara",
+      "top_board_share": 1.0
+    },
+    {
+      "skill": "xgboost",
+      "category": "ml_dl_nlp",
+      "postings": 1,
+      "share": 0.0009,
+      "in_requirements_or_title": 1,
+      "boards": 1,
+      "top_board": "sigmoid",
+      "top_board_share": 1.0
+    }
+  ],
+  "vocab_gaps_observed": {
+    "note": "known tech terms seen in role sections that the seed vocab does not contain; observed only, never counted",
+    "terms": [
+      {
+        "term": "sas",
+        "postings": 4,
+        "boards": 4
+      },
+      {
+        "term": "julia",
+        "postings": 1,
+        "boards": 1
+      }
+    ]
+  },
+  "sections": {
+    "postings_with_recognized_headings": 0.993,
+    "valid_mentions_by_section": {
+      "requirements": 4491,
+      "responsibilities": 1864,
+      "about": 503,
+      "intro": 425,
+      "title": 62,
+      "benefits": 38,
+      "legal": 6
+    }
+  },
+  "exclusions": {
+    "by_reason": {
+      "ambiguous_negative_pattern": 13,
+      "employer_self_mention": 1037,
+      "ambiguous_followed_by_symbol": 31,
+      "negative_next_word": 3,
+      "ambiguous_no_context": 5
+    },
+    "by_surface": {
+      "Databricks:employer_self_mention": 590,
+      "GitLab:employer_self_mention": 333,
+      "Datadog:employer_self_mention": 94,
+      "Go:ambiguous_followed_by_symbol": 31,
+      "Go:ambiguous_negative_pattern": 13,
+      "Elastic Search:employer_self_mention": 10,
+      "Elasticsearch:employer_self_mention": 9,
+      "Go:ambiguous_no_context": 5,
+      "Excel:negative_next_word": 3,
+      "Claude Code:employer_self_mention": 1
+    },
+    "samples": [
+      {
+        "reason": "ambiguous_followed_by_symbol",
+        "surface": "Go",
+        "context": "pplications. This high-impact role sits within the Lakebase [[Go]]-To-Market team and partners closely with regional Account E"
+      },
+      {
+        "reason": "ambiguous_followed_by_symbol",
+        "surface": "Go",
+        "context": "anies and development teams in enterprise software. |  | The IT [[Go]]-to-Market organization is looking for a seasoned Staff Tech"
+      },
+      {
+        "reason": "ambiguous_followed_by_symbol",
+        "surface": "Go",
+        "context": "onal GTM and AI initiatives. The team partners closely with [[Go]]-to-Market leaders to enable revenue growth, improve seller "
+      },
+      {
+        "reason": "ambiguous_followed_by_symbol",
+        "surface": "Go",
+        "context": "ging large, complex, technology-enabled programs supporting [[Go]]-to-Market (GTM) stakeholders |  | - Strong understanding of GTM"
+      },
+      {
+        "reason": "ambiguous_negative_pattern",
+        "surface": "Go",
+        "context": "gether to accomplish this. |  | In pursuit of this mission, our [[Go]] To Market (GTM) team is responsible for helping customers l"
+      },
+      {
+        "reason": "ambiguous_negative_pattern",
+        "surface": "Go",
+        "context": "gether to accomplish this. |  | In pursuit of this mission, our [[Go]] To Market (GTM) team is responsible for helping customers l"
+      },
+      {
+        "reason": "ambiguous_negative_pattern",
+        "surface": "Go",
+        "context": " warning signals—and turn them into meaningful insights. |  | - [[Go]] beyond the rulebook | Build expertise across RBI, SEBI, stock"
+      },
+      {
+        "reason": "ambiguous_negative_pattern",
+        "surface": "Go",
+        "context": "le, you will: |  | - Drive Customer Impact & Value Realization: [[Go]] beyond technical support to consistently deliver measurable"
+      },
+      {
+        "reason": "ambiguous_no_context",
+        "surface": "Go",
+        "context": "s the React and TypeScript frontend, the GraphQL layer, and [[Go]] backend services. |  | - Own the load time and responsiveness o"
+      },
+      {
+        "reason": "ambiguous_no_context",
+        "surface": "Go",
+        "context": " make the trade-offs explicit. |  | - Build fast, with quality. [[Go]] from idea to working prototype in days, with AI coding tool"
+      },
+      {
+        "reason": "ambiguous_no_context",
+        "surface": "Go",
+        "context": "ertise in Java with a demonstrated ability to rapidly adopt [[Go]]), along with a proven track record of setting the bar for c"
+      },
+      {
+        "reason": "ambiguous_no_context",
+        "surface": "Go",
+        "context": "built and operated under real load |  |  - Working knowledge of [[Go]], or a strong willingness to learn it: you'll work in both l"
+      },
+      {
+        "reason": "employer_self_mention",
+        "surface": "Databricks",
+        "context": "ss, which is one of our fastest growing markets in APJ. The [[Databricks]] Sales Team is driving growth through strategic and innovati"
+      },
+      {
+        "reason": "employer_self_mention",
+        "surface": "Databricks",
+        "context": "ross India reach their full potential, through the power of [[Databricks]] Data Intelligence Platform. |  | You know how to sell innovatio"
+      },
+      {
+        "reason": "employer_self_mention",
+        "surface": "Databricks",
+        "context": "ntify the most viable use cases in each account to maximise [[Databricks]]' impact |  | - Orchestrate and work with teams to maximise the "
+      },
+      {
+        "reason": "employer_self_mention",
+        "surface": "Databricks",
+        "context": "chestrate and work with teams to maximise the impact of the [[Databricks]] ecosystem on your territory |  | - Build value with all engagem"
+      },
+      {
+        "reason": "negative_next_word",
+        "surface": "Excel",
+        "context": "r needs, enabling effective decision-making at all level |  | - [[Excel]] at tracking workstreams, managing dependencies, and driving"
+      },
+      {
+        "reason": "negative_next_word",
+        "surface": "Excel",
+        "context": "prehensive unit and functional tests. |  | - Lead Remote Teams: [[Excel]] at working with remote teams and individuals while relentle"
+      },
+      {
+        "reason": "negative_next_word",
+        "surface": "Excel",
+        "context": "prehensive unit and functional tests. |  | - Lead Remote Teams: [[Excel]] at working with remote teams and individuals while relentle"
+      }
+    ],
+    "accepted_ambiguous_samples": [
+      {
+        "surface": "Go",
+        "context": " FastAPI and Python; we're in the middle of rewriting it in [[Go]]. |  | We're hiring a Staff Engineer to own this platform end-to"
+      },
+      {
+        "surface": "Go",
+        "context": "ars building production backend systems at scale |  |  - Strong [[Go]] in production: you've designed, built, and operated Go serv"
+      },
+      {
+        "surface": "Go",
+        "context": "rong Go in production: you've designed, built, and operated [[Go]] services under real load |  |  - Comfortable in Python: you'll "
+      },
+      {
+        "surface": "Go",
+        "context": "ustomers depend on. |  | You will work across the full stack in [[Go]] and Rust, from low-level policy enforcement and cryptograph"
+      },
+      {
+        "surface": "Go",
+        "context": "ficiency in at least one system or backend language such as [[Go]], Rust, or C/C++, and a willingness to work in others as the"
+      },
+      {
+        "surface": "R",
+        "context": "variety of industry markets |  | - Coding experience in Python, [[R]], Java, Apache Spark™ or Scala |  | - Experience building distri"
+      }
+    ]
+  },
+  "tracked_role_postings_without_skill": [
+    "Finance and Strategy Data Analyst",
+    "Senior Data Analyst",
+    "Senior Engineering Manager - Backend",
+    "Senior Product Manager - Data & Analytics Platform",
+    "Senior Software Engineer- (Market Accelerator)",
+    "Senior Staff Software Engineer (Backend)",
+    "Senior Staff Software Engineer - Backend",
+    "Senior Staff Software Engineer, Payments",
+    "Staff Software Engineer- (Market Accelerator)",
+    "fraud analytics engineer"
+  ],
+  "notes": [
+    "Point-in-time snapshot over the fixed employer panel; not a trend.",
+    "Skill counts use role sections only, so an employer's product blurb in its About section (e.g. 'runs on AWS, GCP and Azure') is not counted as demand.",
+    "NER candidates are vocabulary-gap suggestions for review, not counted skills."
+  ]
+}
